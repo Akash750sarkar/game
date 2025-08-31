@@ -1,0 +1,43 @@
+body {
+  background-color: rgb(36, 65, 54);
+  text-align: center;
+}
+
+.Buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#red,
+#green,
+#blue,
+#yellow {
+  border: 5px solid black;
+  border-radius: 10px;
+  box-shadow: 10px 10px 10px;
+  height: 200px;
+  width: 200px;
+  margin: 30px;
+}
+#red {
+  background-color: red;
+}
+#green {
+  background-color: green;
+}
+
+#blue {
+  background-color: blue;
+}
+#yellow {
+  background-color: yellow;
+}
+
+.flash {
+  background-color: white !important;
+  /* box-shadow: 10px 10px 10px rgb(174, 9, 174); */
+}
+.userFlash {
+  background-color: purple !important;
+}
